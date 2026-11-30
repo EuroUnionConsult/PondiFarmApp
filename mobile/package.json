@@ -49,7 +49,7 @@
     "@types/leaflet": "1.9.12",
     "@types/react": "~19.1.10",
     "@types/three": "0.169.0",
-    "babel-preset-expo": "~54.0.10",
+    "babel-preset-expo": "~58.0.27",
     "typescript": "~5.9.2"
   },
   "private": true
